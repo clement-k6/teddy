@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jerome | AI Data Specialist</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap');
+    
+    body {
+      font-family: 'Inter', system_ui, sans-serif;
+    }
+    
+    .heading-font {
+      font-family: 'Space Grotesk', sans-serif;
+    }
+
+    .hero-bg {
+      background: linear-gradient(135deg, #0a0a0a 0%, #1a1a2e 100%);
+    }
+
+    .glass {
+      background: rgba(255, 255, 255, 0.05);
+      backdrop-filter: blur(12px);
+    }
+
+    .card-hover {
+      transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+    
+    .card-hover:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);
+    }
+  </style>
+</head>
+<body class="bg-zinc-950 text-zinc-200">
+
+  <!-- NAVBAR -->
+  <nav class="fixed top-0 left-0 right-0 z-50 border-b border-zinc-800 bg-zinc-950/80 backdrop-blur-lg">
+    <div class="max-w-6xl mx-auto px-6 py-5 flex items-center justify-between">
+      <div class="flex items-center gap-3">
+        <div class="w-9 h-9 rounded-2xl bg-cyan-400 flex items-center justify-center text-zinc-950 font-bold text-2xl">J</div>
+        <span class="font-semibold text-2xl tracking-tighter heading-font">Jerome</span>
+      </div>
+      
+      <div class="hidden md:flex items-center gap-8 text-sm font-medium">
+        <a href="#about" class="hover:text-cyan-400 transition-colors">About</a>
+        <a href="#experience" class="hover:text-cyan-400 transition-colors">Experience</a>
+        <a href="#skills" class="hover:text-cyan-400 transition-colors">Skills</a>
+        <a href="#projects" class="hover:text-cyan-400 transition-colors">Projects</a>
+        <a href="#contact" class="hover:text-cyan-400 transition-colors">Contact</a>
+      </div>
+
+      <a href="Jerome_CV.pdf" target="_blank" 
+         class="px-5 py-2.5 bg-white text-zinc-900 rounded-2xl font-semibold text-sm flex items-center gap-2 hover:bg-cyan-400 hover:text-zinc-900 transition-all">
+        <i class="fas fa-download"></i>
+        <span>Download CV</span>
+      </a>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero-bg min-h-screen flex items-center pt-20">
+    <div class="max-w-6xl mx-auto px-6 py-20 grid md:grid-cols-2 gap-12 items-center">
+      <div class="space-y-8">
+        <div class="inline-flex items-center gap-2 px-4 py-2 rounded-3xl bg-zinc-900 border border-zinc-700 text-sm">
+          <div class="w-2 h-2 bg-emerald-400 rounded-full animate-pulse"></div>
+          Available for Remote AI Data Work
+        </div>
+        
+        <h1 class="text-6xl md:text-7xl font-bold tracking-tighter leading-none heading-font">
+          Jerome
+        </h1>
+        <h2 class="text-3xl md:text-4xl text-cyan-400 font-medium">Data Analyst &amp; AI Language Specialist</h2>
+        
+        <p class="text-xl text-zinc-400 max-w-md">
+          Native Oromo speaker dedicated to improving AI models through high-quality data annotation, 
+          linguistic expertise, and cultural accuracy.
+        </p>
+
+        <div class="flex items-center gap-4">
+          <a href="#contact" 
+             class="px-8 py-4 bg-cyan-400 hover:bg-cyan-300 transition-all text-zinc-900 font-semibold rounded-3xl flex items-center gap-3 text-lg">
+            Let's Collaborate
+            <i class="fas fa-arrow-right"></i>
+          </a>
+          <a href="#experience" 
+             class="px-8 py-4 border border-zinc-700 hover:border-zinc-400 transition-all rounded-3xl font-medium">
+            Explore My Work
+          </a>
+        </div>
+
+        <div class="flex items-center gap-8 text-sm pt-6">
+          <div>
+            <span class="block text-cyan-400 font-mono text-2xl font-semibold">Nairobi</span>
+            <span class="text-zinc-500">Kenya</span>
+          </div>
+          <div class="h-8 w-px bg-zinc-800"></div>
+          <div>
+            <span class="block text-emerald-400 font-medium">Native Oromo</span>
+            <span class="text-zinc-500">Advanced English (C1/C2)</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="flex justify-center md:justify-end">
+        <div class="relative">
+          <img src="https://picsum.photos/id/64/600/700" 
+               alt="Jerome" 
+               class="w-80 md:w-96 rounded-3xl shadow-2xl border border-zinc-700">
+          <div class="absolute -bottom-4 -right-4 bg-zinc-900 border border-zinc-700 rounded-3xl px-6 py-4 glass">
+            <div class="flex items-center gap-3">
+              <div class="text-4xl">📈</div>
+              <div>
+                <div class="font-semibold">AI Model Improvement</div>
+                <div class="text-cyan-400 text-2xl font-bold">Up to 25%</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="py-24 border-t border-zinc-800">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="grid md:grid-cols-12 gap-16 items-center">
+        <div class="md:col-span-5">
+          <h2 class="text-5xl font-bold heading-font tracking-tighter mb-6">Hi, I'm Jerome 👋</h2>
+          <p class="text-zinc-400 text-lg leading-relaxed">
+            Native Oromo (Afaan Oromoo) speaker with strong experience in AI data annotation, 
+            content evaluation, and linguistic quality assurance. 
+          </p>
+          <p class="text-zinc-400 text-lg leading-relaxed mt-6">
+            Passionate about bridging African languages with advanced AI systems.
+          </p>
+        </div>
+        
+        <div class="md:col-span-7">
+          <div class="grid grid-cols-2 gap-6">
+            <div class="glass border border-zinc-700 rounded-3xl p-8">
+              <div class="text-cyan-400 mb-4">
+                <i class="fas fa-language text-4xl"></i>
+              </div>
+              <h3 class="text-2xl font-semibold mb-2">Linguistic Expert</h3>
+              <p class="text-zinc-400">Deep knowledge of Oromo language, culture, and nuances.</p>
+            </div>
+            
+            <div class="glass border border-zinc-700 rounded-3xl p-8">
+              <div class="text-cyan-400 mb-4">
+                <i class="fas fa-robot text-4xl"></i>
+              </div>
+              <h3 class="text-2xl font-semibold mb-2">AI Data Specialist</h3>
+              <p class="text-zinc-400">Annotation, pairwise comparison, quality control &amp; model evaluation.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section id="experience" class="bg-zinc-900 py-24">
+    <div class="max-w-6xl mx-auto px-6">
+      <h2 class="text-5xl font-bold heading-font tracking-tighter mb-12 text-center">Experience</h2>
+      
+      <div class="space-y-12">
+        <div class="grid md:grid-cols-12 gap-8 card-hover bg-zinc-950 border border-zinc-800 rounded-3xl p-8">
+          <div class="md:col-span-4">
+            <div class="font-mono text-sm text-cyan-400">JAN 2025 — PRESENT</div>
+            <h3 class="text-2xl font-semibold mt-2">Academic Research &amp; Data Assistant</h3>
+            <p class="text-zinc-400">Kenyatta University</p>
+          </div>
+          <div class="md:col-span-8">
+            <ul class="space-y-4 text-zinc-300">
+              <li class="flex gap-3"><span class="text-cyan-400 mt-1">•</span> Improved AI model performance by <span class="font-semibold text-emerald-400">25%</span> in 3 months</li>
+              <li class="flex gap-3"><span class="text-cyan-400 mt-1">•</span> Data annotation, labeling, and object tagging (audio, text, surveys)</li>
+              <li class="flex gap-3"><span class="text-cyan-400 mt-1">•</span> Quality evaluation and documentation for research integrity</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="grid md:grid-cols-12 gap-8 card-hover bg-zinc-950 border border-zinc-800 rounded-3xl p-8">
+          <div class="md:col-span-4">
+            <div class="font-mono text-sm text-cyan-400">JAN 2023 — PRESENT</div>
+            <h3 class="text-2xl font-semibold mt-2">Freelance Content Creator &amp; Language Specialist</h3>
+            <p class="text-zinc-400">Self-employed</p>
+          </div>
+          <div class="md:col-span-8">
+            <ul class="space-y-4 text-zinc-300">
+              <li class="flex gap-3"><span class="text-cyan-400 mt-1">•</span> Enhanced AI performance by <span class="font-semibold text-emerald-400">15%</span> through expert annotation</li>
+              <li class="flex gap-3"><span class="text-cyan-400 mt-1">•</span> Oromo ↔ English translation, evaluation &amp; cultural adaptation</li>
+              <li class="flex gap-3"><span class="text-cyan-400 mt-1">•</span> Created high-quality Oromo educational content</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills" class="py-24">
+    <div class="max-w-6xl mx-auto px-6">
+      <h2 class="text-5xl font-bold heading-font tracking-tighter mb-12 text-center">Skills</h2>
+      <div class="grid md:grid-cols-3 gap-8">
+        <div class="glass border border-zinc-700 rounded-3xl p-8">
+          <h3 class="text-cyan-400 mb-6 text-xl font-semibold">Languages</h3>
+          <div class="space-y-6">
+            <div class="flex justify-between"><span class="font-medium">Oromo (Afaan Oromoo)</span><span class="text-emerald-400">Native</span></div>
+            <div class="flex justify-between"><span class="font-medium">English</span><span class="text-emerald-400">C1/C2</span></div>
+            <div class="flex justify-between"><span class="font-medium">Swahili</span><span class="text-emerald-400">Intermediate</span></div>
+          </div>
+        </div>
+
+        <div class="glass border border-zinc-700 rounded-3xl p-8">
+          <h3 class="text-cyan-400 mb-6 text-xl font-semibold">AI &amp; Data Skills</h3>
+          <div class="flex flex-wrap gap-2">
+            <span class="px-4 py-2 bg-zinc-800 rounded-2xl text-sm">Data Annotation</span>
+            <span class="px-4 py-2 bg-zinc-800 rounded-2xl text-sm">Pairwise Comparison</span>
+            <span class="px-4 py-2 bg-zinc-800 rounded-2xl text-sm">Quality Assurance</span>
+            <span class="px-4 py-2 bg-zinc-800 rounded-2xl text-sm">Object Tagging</span>
+            <span class="px-4 py-2 bg-zinc-800 rounded-2xl text-sm">Content Evaluation</span>
+            <span class="px-4 py-2 bg-zinc-800 rounded-2xl text-sm">Dataset Curation</span>
+          </div>
+        </div>
+
+        <div class="glass border border-zinc-700 rounded-3xl p-8">
+          <h3 class="text-cyan-400 mb-6 text-xl font-semibold">Tools &amp; Other</h3>
+          <div class="grid grid-cols-2 gap-4 text-sm">
+            <div class="flex items-center gap-3"><i class="fas fa-check text-emerald-400"></i><span>Google Workspace</span></div>
+            <div class="flex items-center gap-3"><i class="fas fa-check text-emerald-400"></i><span>Microsoft 365</span></div>
+            <div class="flex items-center gap-3"><i class="fas fa-check text-emerald-400"></i><span>Annotation Tools</span></div>
+            <div class="flex items-center gap-3"><i class="fas fa-check text-emerald-400"></i><span>AI Platforms</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="bg-zinc-900 py-24">
+    <div class="max-w-6xl mx-auto px-6">
+      <h2 class="text-5xl font-bold heading-font tracking-tighter mb-12 text-center">Projects</h2>
+      <div class="grid md:grid-cols-2 gap-8">
+        <div class="glass border border-zinc-700 rounded-3xl p-8 card-hover">
+          <h3 class="text-2xl font-semibold mb-3">Language Documentation Project</h3>
+          <p class="text-zinc-400">Led digitization of Oromo stories, proverbs, and terminology for preservation and AI training.</p>
+          <p class="text-xs text-zinc-500 mt-6">2022 — 2024</p>
+        </div>
+
+        <div class="glass border border-zinc-700 rounded-3xl p-8 card-hover">
+          <h3 class="text-2xl font-semibold mb-3">Content Moderator &amp; Digital Contributor</h3>
+          <p class="text-zinc-400">Moderated content, evaluated AI translations, and built datasets in Oromo and English.</p>
+          <p class="text-xs text-zinc-500 mt-6">2022 — 2024</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="bg-gradient-to-b from-zinc-900 to-black py-28 text-center">
+    <div class="max-w-2xl mx-auto px-6">
+      <h2 class="text-5xl font-bold heading-font tracking-tighter mb-6">Let's Improve AI Together</h2>
+      <p class="text-xl text-zinc-400 mb-10">Available immediately for remote part-time freelance AI data roles (15–30+ hours/week).</p>
+      
+      <div class="flex flex-col sm:flex-row gap-4 justify-center">
+        <a href="mailto:teddyjerome10@gmail.com" 
+           class="px-10 py-5 bg-white text-zinc-900 rounded-3xl font-semibold text-lg inline-flex items-center justify-center gap-3 hover:scale-105 transition-transform">
+          <i class="fas fa-envelope"></i>
+          Email Me
+        </a>
+        <a href="tel:+254705440677" 
+           class="px-10 py-5 border border-zinc-600 hover:border-zinc-300 rounded-3xl font-semibold text-lg inline-flex items-center justify-center gap-3 transition-all">
+          <i class="fas fa-phone"></i>
+          +254 705 440677
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-black py-12 border-t border-zinc-900">
+    <div class="max-w-6xl mx-auto px-6 text-center text-zinc-500 text-sm">
+      © 2026 Jerome • Nairobi, Kenya
+    </div>
+  </footer>
+
+  <script>
+    console.log("%cJerome Portfolio Loaded ✨", "color: #22d3ee; font-family: monospace");
+  </script>
+</body>
+</html>
